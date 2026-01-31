@@ -1,0 +1,10 @@
+.wrap {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  color: var(--color-text-muted);
+}
+
+.message {
+  margin: 0 0 1rem;
+  font-size: 0.9375rem;
+}
